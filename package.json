@@ -52,7 +52,7 @@
     "nunjucks": "3.2.4",
     "oxlint": "1.97.0",
     "patch-package": "8.0.1",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "prettier": "3.10.2",
     "sass-embedded": "1.109.0"
   }
