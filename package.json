@@ -54,6 +54,6 @@
     "patch-package": "8.0.1",
     "postcss": "8.5.34",
     "prettier": "3.10.2",
-    "sass-embedded": "1.109.0"
+    "sass-embedded": "2.1.0"
   }
 }
